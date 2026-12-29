@@ -238,7 +238,7 @@ a:hover {
 
 /* Entries (research, projects) */
 .entry {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.75rem;
 }
 
 .entry:last-child {
@@ -308,8 +308,12 @@ a:hover {
   text-wrap: pretty;
 }
 
+.section-body .entry-body:has(+ .entry-tags) {
+  margin-bottom: 0.45rem;
+}
+
 .entry-tags {
-  display: inline;
+  display: block;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -323,7 +327,7 @@ a:hover {
 
 .entry-tags li:not(:last-child)::after {
   content: " · ";
-  color: var(--border);
+  color: #b4b9c2;
 }
 
 /* Skills */
