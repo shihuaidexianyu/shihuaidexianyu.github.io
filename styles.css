@@ -113,14 +113,6 @@ a:hover {
   align-self: start;
 }
 
-.avatar {
-  width: 120px;
-  height: 120px;
-  border-radius: 50%;
-  object-fit: cover;
-  margin-bottom: 1rem;
-}
-
 .site-name {
   margin: 0 0 0.2rem;
   font-family: var(--font-sans);
@@ -426,29 +418,10 @@ a:hover {
 
   .sidebar {
     position: static;
-    display: flex;
-    align-items: center;
-    gap: 1.25rem;
-  }
-
-  .avatar {
-    width: 90px;
-    height: 90px;
-    margin-bottom: 0;
-    flex-shrink: 0;
-  }
-
-  .sidebar-info {
-    flex: 1;
   }
 }
 
 @media (max-width: 480px) {
-  .sidebar {
-    flex-direction: column;
-    text-align: center;
-  }
-
   .entry-header {
     flex-direction: column;
     gap: 0.25rem;
